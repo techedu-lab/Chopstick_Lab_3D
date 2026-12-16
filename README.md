@@ -2,7 +2,7 @@
 
 기술 수업의 나무젓가락 트러스 과제를 화면에서 먼저 지어 보고 부숴 보는 3D 시뮬레이터입니다.
 
-**바로 써 보기 → https://qksrhrrltnf-ctrl.github.io/Chopstick_Lab_3D/**
+**바로 써 보기 → https://techedu-lab.github.io/Chopstick_Lab_3D/**
 
 ---
 
